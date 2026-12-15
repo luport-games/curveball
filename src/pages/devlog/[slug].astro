@@ -1,0 +1,12 @@
+---
+import { getCollection } from 'astro:content';
+import { getPosts } from '@luport/site-kit/devlog';
+import DevlogPost from '../../components/DevlogPost.astro';
+
+// Built from getPosts (never the raw collection): drafts get no page.
+export async function getStaticPaths() {
+  return getPosts(await getCollection('devlog'), 'en').map((post) => ({ params: { slug: post.slug }, props: { post } }));
+}
+const { post } = Astro.props;
+---
+<DevlogPost lang="en" post={post} />

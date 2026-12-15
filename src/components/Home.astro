@@ -1,0 +1,66 @@
+---
+import Base from '@luport/site-kit/Base.astro';
+import Newsletter from '@luport/site-kit/Newsletter.astro';
+import { langPath, withBase, type Lang } from '@luport/site-kit/i18n';
+import { theme } from '../theme.ts';
+import { copy } from '../data/copy.ts';
+import { coreSentence, gameName, steamUrl, newsletterAction } from '../data/game.ts';
+import { siteCss } from './siteStyles.ts';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = copy[lang];
+const base = import.meta.env.BASE_URL;
+const media = (f: string) => withBase(base, `/media/${f}`);
+const devlog = withBase(base, langPath(lang, '/devlog/'));
+const altPath = lang === 'en' ? '/de/' : '/';
+---
+<Base lang={lang} title={t.title} description={t.description} altPath={altPath} theme={theme}>
+  <style slot="head" set:html={siteCss}></style>
+  <h1>{gameName}</h1>
+  <p class="lede">{coreSentence[lang]}</p>
+
+  <div class="hero">
+    <video controls muted loop autoplay playsinline preload="metadata" poster={media('neon-rally.webp')} width="1280" height="720" aria-label={t.heroAlt}>
+      <source src={media('neon-loop.mp4')} type="video/mp4" />
+    </video>
+    <img class="still" src={media('neon-rally.webp')} width="1600" height="900" alt={t.heroAlt} />
+  </div>
+
+  <h2>{t.aboutTitle}</h2>
+  {t.about.map((p) => <p>{p}</p>)}
+
+  <h2>{t.pointsTitle}</h2>
+  <ul class="points">
+    {t.points.map((p) => <li>{p.n && <><strong>{p.n}</strong>{' '}</>}{p.t}</li>)}
+  </ul>
+
+  <h2>{t.shotsTitle}</h2>
+  <figure>
+    <img src={media('neon-tunnel.webp')} width="1600" height="900" alt={t.neon.alt} loading="lazy" />
+    <figcaption>{t.neon.caption}</figcaption>
+  </figure>
+  <div class="shots">
+    <figure>
+      <img src={media('werkhalle-return.webp')} width="1600" height="900" alt={t.werkhalle.alt} loading="lazy" />
+      <figcaption>{t.werkhalle.caption}</figcaption>
+    </figure>
+    <figure>
+      <img src={media('werkhalle-rally.webp')} width="1600" height="900" alt={t.werkhalle2.alt} loading="lazy" />
+      <figcaption>{t.werkhalle2.caption}</figcaption>
+    </figure>
+  </div>
+  <p class="meta">{t.captureNote}</p>
+
+  <h2>{t.steamTitle}</h2>
+  <div class="steam">
+    {steamUrl
+      ? <a class="btn" href={steamUrl} rel="noopener">{t.steamWishlist}</a>
+      : <p>{t.steamSoon}</p>}
+  </div>
+
+  <h2>{t.devlogTitle}</h2>
+  <p>{t.devlogText} <a href={devlog}>{t.devlogLink}</a> · <a href={`${devlog}rss.xml`}>{t.rssLink}</a></p>
+
+  <Newsletter action={newsletterAction} lang={lang} />
+</Base>

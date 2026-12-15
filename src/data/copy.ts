@@ -1,0 +1,108 @@
+import type { Lang } from '@luport/site-kit/i18n';
+
+/**
+ * Page copy. Tone: fast, direct, arcade. Only claims that hold for the shipped build.
+ * No price, no online/multiplayer wording, no dates, no platforms.
+ */
+export const copy = {
+  en: {
+    title: 'Curve Ball – 3D paddle game in a tunnel',
+    description: '3D paddle game in a tunnel. Bend the ball, read the rebound. 40 arenas, distinctive opponents, upgrades and loadouts.',
+    heroAlt: 'Capture from the game: neon tunnel arena in magenta and cyan, the ball flying towards the camera.',
+    aboutTitle: 'The game',
+    about: [
+      'You stand at one end of a tunnel, the opponent at the other. The ball comes straight at you, bending through the air. Catch it with your paddle, put spin on it and send it back where they cannot read it.',
+      'Arenas each have their own look, every stage has its own music track, and the opponents each have their own style. Win rallies, earn stars, push on to the next chapter.',
+    ],
+    pointsTitle: 'What is in the build',
+    points: [
+      { n: '40', t: 'arenas in eight chapters' },
+      { n: '120', t: 'campaign stars to collect' },
+      { n: '', t: 'Distinctive opponents with their own style' },
+      { n: '', t: 'Upgrades and loadouts' },
+      { n: '', t: 'Replay clips of your rallies' },
+      { n: '', t: 'One music track per stage' },
+    ],
+    shotsTitle: 'From the game',
+    neon: {
+      alt: 'Capture from the game: neon arena with a magenta and cyan grid tunnel, glowing shapes on the walls and the ball in the distance.',
+      caption: 'Neon arena: grid tunnel, ball in the distance.',
+    },
+    werkhalle: {
+      alt: 'Capture from the game: workshop hall arena, an orange industrial tunnel with hazard stripes and the ball in flight.',
+      caption: 'Workshop hall (Werkhalle): riveted steel, warm light.',
+    },
+    werkhalle2: {
+      alt: 'Capture from the game: workshop hall arena mid-rally, tunnel lit in amber and the ball in flight.',
+      caption: 'Workshop hall: mid-rally.',
+    },
+    captureNote: 'All captures are from the current build. Some in-game labels are English.',
+    steamTitle: 'Steam',
+    steamSoon: 'Steam page coming soon',
+    steamWishlist: 'Wishlist on Steam',
+    devlogTitle: 'Devlog',
+    devlogText: 'Short notes from the making of the game.',
+    devlogLink: 'Read the devlog',
+    rssLink: 'RSS feed',
+    devlogHeading: 'Devlog',
+    devlogIntro: 'Short notes from the making of Curve Ball.',
+    devlogEmpty: 'No posts yet. The first one will appear here.',
+    backHome: 'Back to Curve Ball',
+    wipPost: 'Work in progress',
+    fallbackNote: 'This post is not translated yet; the English original is shown.',
+    notFoundTitle: 'Page not found',
+    notFoundText: 'This ball went out of bounds. Back to the arena:',
+    feedTitle: 'Curve Ball – Devlog',
+    feedDescription: 'Devlog of Curve Ball, a 3D paddle game in a tunnel.',
+  },
+  de: {
+    title: 'Curve Ball – 3D-Paddle-Spiel im Tunnel',
+    description: '3D-Paddle-Spiel im Tunnel. Biege den Ball, lies den Rückprall. 40 Arenen, markante Gegner, Upgrades und Loadouts.',
+    heroAlt: 'Aufnahme aus dem Spiel: Neon-Tunnelarena in Magenta und Cyan, der Ball fliegt auf die Kamera zu.',
+    aboutTitle: 'Das Spiel',
+    about: [
+      'Du stehst am einen Ende eines Tunnels, der Gegner am anderen. Der Ball kommt geradewegs auf dich zu und krümmt sich durch die Luft. Fang ihn mit dem Paddle ab, gib ihm Effet und schick ihn dorthin zurück, wo der Gegner ihn nicht lesen kann.',
+      'Jede Arena hat ihren eigenen Look, jede Stage ihr eigenes Musikstück, und die Gegner haben jeweils ihren eigenen Stil. Gewinne Ballwechsel, sammle Sterne, spiel dich ins nächste Kapitel.',
+    ],
+    pointsTitle: 'Das steckt im Build',
+    points: [
+      { n: '40', t: 'Arenen in acht Kapiteln' },
+      { n: '120', t: 'Kampagnensterne zum Sammeln' },
+      { n: '', t: 'Markante Gegner mit eigenem Stil' },
+      { n: '', t: 'Upgrades und Loadouts' },
+      { n: '', t: 'Replay-Clips deiner Ballwechsel' },
+      { n: '', t: 'Ein Musikstück pro Stage' },
+    ],
+    shotsTitle: 'Aus dem Spiel',
+    neon: {
+      alt: 'Aufnahme aus dem Spiel: Neon-Arena mit einem Gittertunnel in Magenta und Cyan, leuchtende Formen an den Wänden und der Ball in der Ferne.',
+      caption: 'Neon-Arena: Gittertunnel, der Ball in der Ferne.',
+    },
+    werkhalle: {
+      alt: 'Aufnahme aus dem Spiel: Arena Werkhalle, ein orangefarbener Industrietunnel mit Warnstreifen und der Ball im Flug.',
+      caption: 'Werkhalle: genietetes Stahlblech, warmes Licht.',
+    },
+    werkhalle2: {
+      alt: 'Aufnahme aus dem Spiel: Arena Werkhalle mitten im Ballwechsel, der Tunnel in Bernstein und der Ball im Flug.',
+      caption: 'Werkhalle: mitten im Ballwechsel.',
+    },
+    captureNote: 'Alle Aufnahmen stammen aus dem aktuellen Build. Einige Beschriftungen im Spiel sind englisch.',
+    steamTitle: 'Steam',
+    steamSoon: 'Steam-Seite folgt',
+    steamWishlist: 'Auf die Wunschliste bei Steam',
+    devlogTitle: 'Devlog',
+    devlogText: 'Kurze Notizen aus der Entstehung des Spiels.',
+    devlogLink: 'Zum Devlog',
+    rssLink: 'RSS-Feed',
+    devlogHeading: 'Devlog',
+    devlogIntro: 'Kurze Notizen aus der Entstehung von Curve Ball.',
+    devlogEmpty: 'Noch keine Beiträge. Der erste erscheint hier.',
+    backHome: 'Zurück zu Curve Ball',
+    wipPost: 'In Arbeit',
+    fallbackNote: 'Dieser Beitrag ist noch nicht übersetzt; hier steht das englische Original.',
+    notFoundTitle: 'Seite nicht gefunden',
+    notFoundText: 'Dieser Ball ist im Aus gelandet. Zurück in die Arena:',
+    feedTitle: 'Curve Ball – Devlog',
+    feedDescription: 'Devlog von Curve Ball, einem 3D-Paddle-Spiel im Tunnel.',
+  },
+} as const satisfies Record<Lang, unknown>;

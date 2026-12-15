@@ -1,0 +1,7 @@
+node_modules/
+dist/
+dist-fixture/
+.astro/
+.env
+.env.*
+.DS_Store

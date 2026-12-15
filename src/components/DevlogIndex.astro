@@ -1,0 +1,39 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@luport/site-kit/Base.astro';
+import { getPosts } from '@luport/site-kit/devlog';
+import { ui, langPath, withBase, type Lang } from '@luport/site-kit/i18n';
+import { theme } from '../theme.ts';
+import { copy } from '../data/copy.ts';
+import { siteCss } from './siteStyles.ts';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = copy[lang];
+const base = import.meta.env.BASE_URL;
+// Only getPosts: drafts never reach a list.
+const posts = getPosts(await getCollection('devlog'), lang);
+const day = (d: Date) => d.toISOString().slice(0, 10);
+---
+<Base lang={lang} title={`${t.devlogHeading} – Curve Ball`} description={t.devlogIntro}
+  altPath={lang === 'en' ? '/de/devlog/' : '/devlog/'} theme={theme}>
+  <style slot="head" set:html={siteCss}></style>
+  <p><a href={withBase(base, langPath(lang, '/'))}>{t.backHome}</a></p>
+  <h1>{t.devlogHeading}</h1>
+  <p>{t.devlogIntro} <a href={withBase(base, langPath(lang, '/devlog/rss.xml'))}>{t.rssLink}</a></p>
+  {posts.length === 0
+    ? <p>{t.devlogEmpty}</p>
+    : (
+      <ul class="posts">
+        {posts.map((p) => (
+          <li>
+            <time datetime={day(p.data.date)}>{day(p.data.date)}</time><br />
+            <a href={withBase(base, langPath(lang, `/devlog/${p.slug}/`))}>{p.data.title}</a>
+            {p.fallback && <>{' '}<span lang="en">{ui.en.english}</span></>}
+            {p.data.wip && <>{' '}<span class="wip">{t.wipPost}</span></>}
+            <p>{p.data.summary}</p>
+          </li>
+        ))}
+      </ul>
+    )}
+</Base>

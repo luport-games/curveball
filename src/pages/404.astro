@@ -1,0 +1,14 @@
+---
+import Base from '@luport/site-kit/Base.astro';
+import { withBase } from '@luport/site-kit/i18n';
+import { theme } from '../theme.ts';
+import { copy } from '../data/copy.ts';
+import { siteCss } from '../components/siteStyles.ts';
+const base = import.meta.env.BASE_URL;
+---
+<Base lang="en" title={`${copy.en.notFoundTitle} – Curve Ball`} description={copy.en.notFoundTitle} altPath="/de/" theme={theme} noindex>
+  <style slot="head" set:html={siteCss}></style>
+  <h1>{copy.en.notFoundTitle}</h1>
+  <p>{copy.en.notFoundText} <a href={withBase(base, '/')}>Curve Ball</a></p>
+  <p lang="de">{copy.de.notFoundText} <a href={withBase(base, '/de/')}>Curve Ball</a></p>
+</Base>
