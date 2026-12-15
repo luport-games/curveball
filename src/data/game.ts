@@ -5,6 +5,6 @@ export const steamUrl: string | null = null;
 export const newsletterAction: string | null = null;
 
 export const coreSentence = {
-  en: '3D paddle game in a tunnel. Bend the ball, read the rebound.',
-  de: '3D-Paddle-Spiel im Tunnel. Biege den Ball, lies den Rückprall.',
+  en: 'First-person paddle duels in a tunnel. Put spin on the ball and outplay every rebound.',
+  de: 'Paddle-Duelle aus der Ich-Perspektive im Tunnel. Gib dem Ball Effet und überliste jeden Rückprall.',
 } as const;

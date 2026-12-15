@@ -8,8 +8,8 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const astroBin = join(root, 'node_modules/astro/astro.js');
 
-const CORE_EN = '3D paddle game in a tunnel. Bend the ball, read the rebound.';
-const CORE_DE = '3D-Paddle-Spiel im Tunnel. Biege den Ball, lies den Rückprall.';
+const CORE_EN = 'First-person paddle duels in a tunnel. Put spin on the ball and outplay every rebound.';
+const CORE_DE = 'Paddle-Duelle aus der Ich-Perspektive im Tunnel. Gib dem Ball Effet und überliste jeden Rückprall.';
 
 function build(outDir, fixtures) {
   const env = { ...process.env, CB_OUT_DIR: outDir };

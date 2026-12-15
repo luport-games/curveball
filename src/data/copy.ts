@@ -7,7 +7,7 @@ import type { Lang } from '@luport/site-kit/i18n';
 export const copy = {
   en: {
     title: 'Curve Ball – 3D paddle game in a tunnel',
-    description: '3D paddle game in a tunnel. Bend the ball, read the rebound. 40 arenas, distinctive opponents, upgrades and loadouts.',
+    description: 'First-person paddle duels in a tunnel. Put spin on the ball and outplay every rebound. 40 arenas, distinctive opponents, upgrades and loadouts.',
     heroAlt: 'Capture from the game: neon tunnel arena in magenta and cyan, the ball flying towards the camera.',
     aboutTitle: 'The game',
     about: [
@@ -57,7 +57,7 @@ export const copy = {
   },
   de: {
     title: 'Curve Ball – 3D-Paddle-Spiel im Tunnel',
-    description: '3D-Paddle-Spiel im Tunnel. Biege den Ball, lies den Rückprall. 40 Arenen, markante Gegner, Upgrades und Loadouts.',
+    description: 'Paddle-Duelle aus der Ich-Perspektive im Tunnel. Gib dem Ball Effet und überliste jeden Rückprall. 40 Arenen, markante Gegner, Upgrades und Loadouts.',
     heroAlt: 'Aufnahme aus dem Spiel: Neon-Tunnelarena in Magenta und Cyan, der Ball fliegt auf die Kamera zu.',
     aboutTitle: 'Das Spiel',
     about: [
