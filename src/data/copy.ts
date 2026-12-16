@@ -28,13 +28,13 @@ export const copy = {
       alt: 'Capture from the game: neon arena with a magenta and cyan grid tunnel, glowing shapes on the walls and the ball in the distance.',
       caption: 'Neon arena: grid tunnel, ball in the distance.',
     },
-    werkhalle: {
-      alt: 'Capture from the game: workshop hall arena, an orange industrial tunnel with hazard stripes and the ball in flight.',
-      caption: 'Workshop hall (Werkhalle): riveted steel, warm light.',
+    mondbasis: {
+      alt: 'Capture from the game: Moon Base arena, an open steel gangway across the lunar surface with the Earth in the sky and the ball in flight.',
+      caption: 'Moon Base: an open gangway, the Earth overhead.',
     },
-    werkhalle2: {
-      alt: 'Capture from the game: workshop hall arena mid-rally, tunnel lit in amber and the ball in flight.',
-      caption: 'Workshop hall: mid-rally.',
+    labyrinth: {
+      alt: 'Capture from the game: Labyrinth arena, a torch-lit stone corridor with meander friezes and a maze relief on the wall, the ball in flight.',
+      caption: 'Labyrinth: torchlight, meanders and a maze on the wall.',
     },
     captureNote: 'All captures are from the current build. Some in-game labels are English.',
     steamTitle: 'Steam',
@@ -78,13 +78,13 @@ export const copy = {
       alt: 'Aufnahme aus dem Spiel: Neon-Arena mit einem Gittertunnel in Magenta und Cyan, leuchtende Formen an den Wänden und der Ball in der Ferne.',
       caption: 'Neon-Arena: Gittertunnel, der Ball in der Ferne.',
     },
-    werkhalle: {
-      alt: 'Aufnahme aus dem Spiel: Arena Werkhalle, ein orangefarbener Industrietunnel mit Warnstreifen und der Ball im Flug.',
-      caption: 'Werkhalle: genietetes Stahlblech, warmes Licht.',
+    mondbasis: {
+      alt: 'Aufnahme aus dem Spiel: Arena Mondbasis, ein offener Stahlsteg über der Mondoberfläche, am Himmel die Erde, der Ball im Flug.',
+      caption: 'Mondbasis: ein offener Steg, darüber die Erde.',
     },
-    werkhalle2: {
-      alt: 'Aufnahme aus dem Spiel: Arena Werkhalle mitten im Ballwechsel, der Tunnel in Bernstein und der Ball im Flug.',
-      caption: 'Werkhalle: mitten im Ballwechsel.',
+    labyrinth: {
+      alt: 'Aufnahme aus dem Spiel: Arena Labyrinth, ein Steingang im Fackellicht mit Mäanderfriesen und einem Labyrinth-Relief an der Wand, der Ball im Flug.',
+      caption: 'Labyrinth: Fackellicht, Mäander und ein Irrgarten an der Wand.',
     },
     captureNote: 'Alle Aufnahmen stammen aus dem aktuellen Build. Einige Beschriftungen im Spiel sind englisch.',
     steamTitle: 'Steam',
